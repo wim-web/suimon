@@ -26,6 +26,6 @@
     "typescript": "7.0.2",
     "vite": "8.4.0",
     "vitest": "5.1.2",
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.65.2"
   }
 }
