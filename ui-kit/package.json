@@ -21,7 +21,7 @@
   "dependencies": { "@xyflow/react": "12.12.1", "lucide-react": "1.88.0" },
   "devDependencies": {
     "@playwright/test": "1.65.2",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "react": "19.3.1",
